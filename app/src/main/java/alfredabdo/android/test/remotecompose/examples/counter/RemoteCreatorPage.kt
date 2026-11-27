@@ -15,7 +15,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.remote.creation.compose.action.hostAction
-import androidx.compose.remote.creation.compose.action.valueChange
+import androidx.compose.remote.creation.compose.action.valueChangeAction
 import androidx.compose.remote.creation.compose.capture.captureSingleRemoteDocument
 import androidx.compose.remote.creation.compose.layout.RemoteAlignment
 import androidx.compose.remote.creation.compose.layout.RemoteColumn
@@ -123,7 +123,7 @@ private fun RemoteContent() {
             "Press me to increase the counter above".rs,
             RemoteModifier
                 .clickable(
-                    valueChange(counter, counter + 1),
+                    valueChangeAction(counter, counter + 1),
                 )
                 .padding(16.rdp),
         )

@@ -154,8 +154,8 @@ private fun RemoteContent() {
                 .background(
                     RemoteBrush.linearGradient(
                         listOf(primaryColor, secondaryColor),
-                        start = RemoteOffset(0f, 0f),
-                        end = RemoteOffset(brushOffset, 0f),
+                        start = RemoteOffset(0f.rf, 0f.rf),
+                        end = RemoteOffset(brushOffset, 0f.rf),
                     )
                 )
         )

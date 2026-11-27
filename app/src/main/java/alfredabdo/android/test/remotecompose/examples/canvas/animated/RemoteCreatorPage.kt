@@ -143,9 +143,9 @@ private fun RemoteContent() {
         )
         withTransform({
             translate(0.rf, padding + textPaint.textSize + separatorPadding)
-            clipRect(padding, 0.rf, width - padding, height)
+            clipRect(padding, 0.rf, this@RemoteCanvas.width - padding, this@RemoteCanvas.height)
         }) {
-            drawLine(separatorPaint, RemoteOffset(0f, 0f), RemoteOffset(width, 0f))
+            drawLine(separatorPaint, RemoteOffset(0f.rf, 0f.rf), RemoteOffset(width, 0f.rf))
         }
         drawCircle(
             circlePaint,

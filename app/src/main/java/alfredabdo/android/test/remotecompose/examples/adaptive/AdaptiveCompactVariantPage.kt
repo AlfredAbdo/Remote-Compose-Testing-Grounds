@@ -14,9 +14,9 @@ import androidx.compose.remote.creation.compose.modifier.padding
 import androidx.compose.remote.creation.compose.state.rc
 import androidx.compose.remote.creation.compose.state.rf
 import androidx.compose.remote.creation.compose.state.rs
+import androidx.compose.remote.creation.compose.text.RemoteTextAlign
 import androidx.compose.remote.tooling.preview.RemoteComponentPreview
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.text.style.TextAlign
 
 @RemoteComposable
 @Composable
@@ -31,7 +31,7 @@ fun AdaptiveCompactVariantPage(
         RemoteText(
             "This is the design on a phone".rs,
             RemoteModifier.fillMaxWidth(),
-            textAlign = TextAlign.Center,
+            textAlign = RemoteTextAlign.Center,
         )
     }
 }

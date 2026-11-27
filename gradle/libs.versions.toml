@@ -1,19 +1,19 @@
 [versions]
-agp = "9.5.1"
+agp = "9.5.3"
 kotlin = "2.4.21"
 desugarJDK = "2.1.5"
 
 kotlinx-coroutines = "1.11.0"
-kotlinx-serialization = "1.12.0"
+kotlinx-serialization = "1.13.0"
 
 core = "1.19.1"
-lifecycleKtx = "2.11.0"
+lifecycleKtx = "2.11.1"
 activityCompose = "1.13.0"
-composeBom = "2026.09.00"
-nav3Core = "1.2.1"
+composeBom = "2026.11.01"
+nav3Core = "1.2.2"
 
-composeRemote = "1.0.0-alpha23"
-composeRemoteFoundation = "1.0.0-alpha06"
+composeRemote = "1.0.0-alpha24"
+composeRemoteFoundation = "1.0.0-alpha07"
 
 okhttp = "5.5.1"
 
