@@ -4,7 +4,6 @@ import alfredabdo.android.test.remotecompose.annotations.DefaultPreview
 import alfredabdo.android.test.remotecompose.ui.theme.AppTheme
 import alfredabdo.android.test.remotecompose.ui.topbar.MainBackIcon
 import alfredabdo.android.test.remotecompose.ui.topbar.MainTopAppBar
-import android.annotation.SuppressLint
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -101,7 +100,6 @@ private fun RemoteCreatorUI(
     }
 }
 
-@SuppressLint("RestrictedApi") //for RemoteInt.plus
 @RemoteComposable
 @Composable
 private fun RemoteContent() {

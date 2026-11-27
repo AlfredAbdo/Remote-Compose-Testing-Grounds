@@ -97,7 +97,7 @@ private fun RemoteCreatorUI(
     }
 }
 
-@SuppressLint("RestrictedApi") //remote.time.ContinuousSec(), drawAnchoredText, withTransform
+@SuppressLint("RestrictedApi") //remote.time.ContinuousSec()
 @RemoteComposable
 @Composable
 private fun RemoteContent() {
@@ -133,14 +133,15 @@ private fun RemoteContent() {
         )
 
 
-        drawAnchoredText(
+        /*drawAnchoredText(
             "Hello!".rs,
             anchorX = padding,
             anchorY = padding,
             panX = (-1).rf,
             panY = 1.rf,
             paint = textPaint
-        )
+        )*/
+        drawText("Hello!".rs, padding, padding + textPaint.textSize, paint = textPaint)
         withTransform({
             translate(0.rf, padding + textPaint.textSize + separatorPadding)
             clipRect(padding, 0.rf, this@RemoteCanvas.width - padding, this@RemoteCanvas.height)
