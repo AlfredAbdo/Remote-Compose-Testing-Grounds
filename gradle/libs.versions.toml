@@ -9,11 +9,11 @@ kotlinx-serialization = "1.13.0"
 core = "1.19.1"
 lifecycleKtx = "2.11.1"
 activityCompose = "1.13.0"
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 nav3Core = "1.2.2"
 
-composeRemote = "1.0.0-alpha24"
-composeRemoteFoundation = "1.0.0-alpha07"
+composeRemote = "1.0.0-alpha25"
+composeRemoteFoundation = "1.0.0-alpha08"
 
 okhttp = "5.5.1"
 
